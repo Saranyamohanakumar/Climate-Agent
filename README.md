@@ -45,6 +45,6 @@ The first version was written by an AI assistant. I then extended and tested it 
 - Found a false warning: the number check did not know today's date. I fixed it and tested again.
 - Improved the instructions so that the answer describes cold months clearly.
 
-Example chart: [December temperatures in Uppsala](reports/Uppsala_2025-12.png)
+Example chart: [December temperatures in Uppsala](Uppsala_2025-12.png)
 
 Data: [SMHI](https://www.smhi.se/data/om-smhis-data/villkor-for-anvandning), CC BY 4.0. The averages are calculated by this project.
