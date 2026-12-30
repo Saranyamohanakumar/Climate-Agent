@@ -1,0 +1,57 @@
+[
+  {
+    "tool": "compare_month_with_normal",
+    "arguments": "{\"year\":2025,\"month\":12,\"place\":\"Uppsala\"}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December 2025",
+      "days_used": "1 to 31",
+      "month_is_complete": true,
+      "unit": "degrees C",
+      "average_temperature": 3.1,
+      "normal_period": "1991 to 2020",
+      "normal_temperature": -0.6,
+      "difference": 3.7,
+      "warmer_than": "29 of the 30 normal years",
+      "colder_than": "1 of the 30 normal years",
+      "verdict": "unusually warm"
+    }
+  },
+  {
+    "tool": "get_long_term_trend",
+    "arguments": "{\"place\":\"Uppsala\",\"month\":12}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December",
+      "unit": "degrees C",
+      "years_used": "1950 to 2025",
+      "earlier_period": "1951 to 1980",
+      "earlier_average": -2.0,
+      "recent_period": "1991 to 2020",
+      "recent_average": -0.6,
+      "change_between_periods": 1.4,
+      "trend": "0.28 degrees C per 10 years"
+    }
+  },
+  {
+    "tool": "get_warmest_years",
+    "arguments": "{\"place\":\"Uppsala\",\"month\":12,\"count\":5}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December",
+      "unit": "degrees C",
+      "years_used": "1950 to 2025",
+      "warmest_years": [
+        "2006: 4.0",
+        "2025: 3.1",
+        "1972: 3.1",
+        "2020: 3.1",
+        "2015: 2.5"
+      ]
+    }
+  },
+  {
+    "summary": "December 2025 in Uppsala was unusually warm, with an average temperature of 3.1 degrees C compared to the normal -0.6 degrees C (1991 to 2020), using all days from 1 to 31. The long-term trend for December shows an increase of 0.28 degrees C per 10 years from 1950 to 2025. \n\nThe 5 warmest Decembers were:\n- 2006: 4.0\n- 2025: 3.1\n- 1972: 3.1\n- 2020: 3.1\n- 2015: 2.5\n\nOne warm or cold month does not prove or disprove climate change.",
+    "unsupported_numbers": []
+  }
+]

@@ -1,0 +1,40 @@
+[
+  {
+    "tool": "compare_month_with_normal",
+    "arguments": "{\"year\":2010,\"place\":\"Uppsala\",\"month\":12}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December 2010",
+      "days_used": "1 to 31",
+      "month_is_complete": true,
+      "unit": "degrees C",
+      "average_temperature": -7.9,
+      "normal_period": "1991 to 2020",
+      "normal_temperature": -0.6,
+      "difference": -7.3,
+      "warmer_than": "0 of the 30 normal years",
+      "colder_than": "29 of the 30 normal years",
+      "verdict": "unusually cold"
+    }
+  },
+  {
+    "tool": "get_long_term_trend",
+    "arguments": "{\"month\":12,\"place\":\"Uppsala\"}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December",
+      "unit": "degrees C",
+      "years_used": "1950 to 2025",
+      "earlier_period": "1951 to 1980",
+      "earlier_average": -2.0,
+      "recent_period": "1991 to 2020",
+      "recent_average": -0.6,
+      "change_between_periods": 1.4,
+      "trend": "0.28 degrees C per 10 years"
+    }
+  },
+  {
+    "summary": "December 2010 in Uppsala was unusually cold, with an average temperature of -7.9 degrees C, which is 7.3 degrees C colder than normal. \n\nFrom 1950 to 2025, December temperatures in Uppsala have shown a warming trend of 0.28 degrees C per 10 years, with the average shifting from -2.0 degrees C in the 1951 to 1980 period to -0.6 degrees C in the 1991 to 2020 period. One warm or cold month does not prove or disprove climate change.",
+    "unsupported_numbers": []
+  }
+]

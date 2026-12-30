@@ -1,0 +1,40 @@
+[
+  {
+    "tool": "compare_month_with_normal",
+    "arguments": "{\"place\":\"Uppsala\",\"year\":2026,\"month\":12}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December 2026",
+      "days_used": "1 to 29",
+      "month_is_complete": false,
+      "unit": "degrees C",
+      "average_temperature": 1.8,
+      "normal_period": "1991 to 2020",
+      "normal_temperature": -0.5,
+      "difference": 2.3,
+      "warmer_than": "24 of the 30 normal years",
+      "colder_than": "6 of the 30 normal years",
+      "verdict": "within the normal range"
+    }
+  },
+  {
+    "tool": "get_long_term_trend",
+    "arguments": "{\"place\":\"Uppsala\",\"month\":12}",
+    "result": {
+      "place": "Uppsala",
+      "month": "December",
+      "unit": "degrees C",
+      "years_used": "1950 to 2025",
+      "earlier_period": "1951 to 1980",
+      "earlier_average": -2.0,
+      "recent_period": "1991 to 2020",
+      "recent_average": -0.6,
+      "change_between_periods": 1.4,
+      "trend": "0.28 degrees C per 10 years"
+    }
+  },
+  {
+    "summary": "December 2026 in Uppsala was within the normal range. The average temperature was 1.8 degrees C compared to the normal temperature of -0.5 degrees C, which is a difference of 2.3 degrees C. Because the month was not complete, days 1 to 29 were used. From 1950 to 2025, the long-term trend for December in Uppsala shows a change of 0.28 degrees C per 10 years. One warm or cold month does not prove or disprove climate change.",
+    "unsupported_numbers": []
+  }
+]
