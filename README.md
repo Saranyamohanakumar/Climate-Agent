@@ -18,6 +18,16 @@ Put one free API key in `.env` first: [Gemini](https://aistudio.google.com/apike
 
 Places: Uppsala, Stockholm, Linköping and Luleå. The first run for a place downloads its measurements from SMHI, so it takes a little longer. Each run saves the answer, the chart and a log of every step in `reports/`.
 
+## Web API
+
+The climate tools can also be used through a small FastAPI web API. It runs on your own computer and needs no AI key.
+
+```
+python -m uvicorn api:app --reload
+```
+
+Then open http://127.0.0.1:8000/docs to try it: `/places`, `/compare` and `/warmest`.
+
 ## How it works
 
 1. `agent.py` sends the question and the tool descriptions to the model.
@@ -44,6 +54,7 @@ The first version was written by an AI assistant. I then extended and tested it 
 - Asked the agent about different months in Uppsala, Stockholm, Linköping and Luleå, including a future month with no data.
 - Found a false warning: the number check did not know today's date. I fixed it and tested again.
 - Improved the instructions so that the answer describes cold months clearly.
+- Added a FastAPI web API with three addresses and two tests. Testing it by hand showed that "uppsala" with a small letter was refused, so I made it accept both.
 
 Example chart: [December temperatures in Uppsala](Uppsala_2025-12.png)
 
